@@ -1,5 +1,3 @@
 # [[1.INICIO]]
-
-#[[2.INTRODUCCIÓN]]
-
-#[[3.GUIA DE USO]]
+# [[2.INTRODUCCIÓN]]
+# [[3.GUIA DE USO]]
